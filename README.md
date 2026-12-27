@@ -149,7 +149,7 @@ The group headings above are for readability. All scripts and CSV files are loca
 ## Installation
 
 ```bash
-git clone https://github.com/Anonymous-Git-1021/logistics-patent-centrality-y02.git
+git clone https://github.com/LEEYJ1021/logistics-patent-centrality-y02.git
 cd logistics-patent-centrality-y02
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
